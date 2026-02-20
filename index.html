@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="sq">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projekti ARISTEU | Bujqësi Rigjenerative</title>
+    <meta name="description"
+        content="Prezantimi për Projektin Bujqësor ARISTEU - Inovacion, IoT dhe Bujqësi Rigjenerative">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Inter:wght@400;500;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="presentation-container">
+        <!-- Progress Bar -->
+        <div class="progress-bar" id="progressBar"></div>
+
+        <!-- Background Container for blurred images -->
+        <div class="bg-layer" id="bgLayer"></div>
+        <div class="particles" id="particles"></div>
+
+        <!-- Slide 1: Welcome -->
+        <section class="slide active" id="slide1" data-bg="">
+            <div class="glass-panel text-center">
+                <img src="assets/AristeuLogo.png" alt="Aristeu Logo"
+                    style="max-height: 120px; margin-bottom: 2rem; display: inline-block;">
+                <div class="badge">Projekti Bujqësor</div>
+                <h1 class="gradient-text title-large">ARISTEU</h1>
+                <h2 class="subtitle">Bujqësi Rigjenerative & Teknologji e Avancuar</h2>
+                <div class="separator"></div>
+                <p class="lead">Një ekosistem i plotë dhe i mbyllur termodinamik, ku natyra, infrastruktura industriale
+                    dhe teknologjia inteligjente <strong>IoT</strong> bashkohen për të rritur efiçencën dhe mirëqenien e
+                    kafshëve.</p>
+                <button class="btn-primary mt-8" onclick="nextSlide()">Fillo Prezantimin <span
+                        class="arrow">→</span></button>
+            </div>
+        </section>
+
+        <!-- Slide 2: HERMES -->
+        <section class="slide" id="slide2" data-bg="assets/hermes_iot.png">
+            <div class="content-split">
+                <div class="text-content glass-panel">
+                    <div class="badge glow-blue">Infrastruktura Digjitale</div>
+                    <h2 class="gradient-text">Sistemi "HERMES"</h2>
+                    <h3>Truri Qendror i Operacioneve</h3>
+                    <p>Sistemi HERMES është një "Rrjet Nervor" i decentralizuar prej sensorësh dhe aktuatorësh që
+                        minimizon gabimin njerëzor dhe optimizon burimet në kohë reale.</p>
+                    <ul class="feature-list">
+                        <li><span class="icon">💻</span> <strong>Arkitektura e Rrjetit:</strong> Server Lokal
+                            <strong>(Raspberry Pi 5)</strong> me softuer <strong>Home Assistant</strong>. Siguron
+                            funksionim të pandërprerë offline dhe <strong>Sovranitet të të Dhënave</strong> pa përdorur
+                            cloud të jashtëm.
+                        </li>
+                        <li><span class="icon">🌡️</span> <strong>Matrica e Monitorimit:</strong> Mikrokontrollues
+                            <strong>ESP32</strong> (<em>The Edge</em>) mbledhin të dhëna çdo 30 sekonda. Sensorë
+                            <strong>MQ-135</strong> monitorojnë gazrat amoniak (NH3), ndërsa <strong>PT100</strong> dhe
+                            sondat pH monitorojnë qumështin dhe akuaponikën.
+                        </li>
+                        <li><span class="icon">🛡️</span> <strong>Sistemi "Watchtower":</strong> 4 Kamera me
+                            <strong>Inteligjencë Artificiale (AI)</strong> për bio-siguri (dallojnë njerëzit nga kafshët
+                            e egra), dhe "Smart Shunts" që mbikëqyrin bateritë LiFePO4 me sisteme hibride për "Load
+                            Shedding".
+                        </li>
+                    </ul>
+                </div>
+                <div class="visual-content">
+                    <div class="image-wrapper">
+                        <img src="assets/hermes_iot.png" alt="Sistemi HERMES Server Room" class="slide-image">
+                        <div class="image-overlay"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 3: PAN Megastructure -->
+        <section class="slide" id="slide3" data-bg="assets/pan_megastructure.png">
+            <div class="content-split reverse">
+                <div class="visual-content">
+                    <div class="image-wrapper">
+                        <img src="assets/pan_megastructure.png" alt="Megastruktura PAN" class="slide-image">
+                        <div class="image-overlay"></div>
+                    </div>
+                </div>
+                <div class="text-content glass-panel">
+                    <div class="badge glow-green">Prodhimi Shtazor</div>
+                    <h2 class="gradient-text">Megastruktura "PAN"</h2>
+                    <h3>Sistemi Bio-Polar (1,350 m²)</h3>
+                    <p>Zemra e operacioneve zooteknike, një Megastrukturë industriale 30x45 metra prej çeliku të
+                        galvanizuar, e cila ndahet përmes një <strong>"Muri të Madh" (The Bio-Wall)</strong> të
+                        pandërprerë për mbrojtjen dhe izolimin absolut nga aromat dhe mikrobet.</p>
+                    <div class="grid-2-col">
+                        <div class="card mini-card">
+                            <h4>Blloku A: Sfera e Pastër</h4>
+                            <p>Ballina jugore, mbulon 360 m². Këtu vendoset Rezidenca e Banimit dhe <strong>Fabrika e
+                                    Djathit</strong> e pajisur me sensorë izolues gazi për pasterizim higjienik me akses
+                                direkt në qumësht të pastër.</p>
+                        </div>
+                        <div class="card mini-card">
+                            <h4>Blloku B: Sfera e Biomasës</h4>
+                            <p>Rreth 990 m² reaktor prodhimi. Aksi qendror shërben si korridor për <em>Agro-Mech</em>.
+                                Përfshin zonën për 20 Lopë Busha, 200 Dele, dhe 30 Dhi me platforma të shkallëzuara
+                                <strong>"Vertical Farming"</strong>.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 4: Waste Flow -->
+        <section class="slide" id="slide4" data-bg="">
+            <div class="glass-panel max-w-4xl mx-auto">
+                <div class="badge glow-orange">Sinergjia Termodinamike</div>
+                <h2 class="gradient-text text-center">Hybrid Waste Flow</h2>
+                <h3 class="text-center">Menaxhimi i Ciklit të Plehut & Energjisë</h3>
+                <div class="separator center"></div>
+                <div class="flex-row">
+                    <div class="flex-col p-4 border-right">
+                        <div class="icon-large text-center mb-2">🔥</div>
+                        <h4 class="text-center">Solid State (Deep Litter)</h4>
+                        <p>Hapësira e stallës operon si një <strong>"Sfungjer Termik"</strong>. Shtresat e kashtës dhe
+                            talaashit thithin mikrobiologjikisht mbetjet e ngurta dhe urinën. Fermentimi gjeneron
+                            nxehtësi bazë <strong>(15-20°C)</strong>, duke ngrohur kafshët natyralisht në dimër.
+                            Dërgohet te Reaktori HESTIA 2 herë në vit.</p>
+                    </div>
+                    <div class="flex-col p-4">
+                        <div class="icon-large text-center mb-2">💧</div>
+                        <h4 class="text-center">Liquid Line (Zonat Operacionale)</h4>
+                        <p>Mbetjet e lëngshme nga larja ditore (<em>Wash-down</em>) e sallës së mjeljes kanalizohen
+                            gravitacionalisht drejt Hestisë. Këto ujëra të "bardha" shërbejnë si një <strong>"starter"
+                                organik</strong> jetik, i pasur me azot, i cili përshpejton kompostimin e mbëtejve të
+                            ngurta.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 5: Mech -->
+        <section class="slide" id="slide5" data-bg="assets/agro_mech.png">
+            <div class="content-split">
+                <div class="text-content glass-panel">
+                    <div class="badge glow-yellow">Logjistika</div>
+                    <h2 class="gradient-text">Agro-Mech & PlatformatCrawler</h2>
+                    <h3>Pavarësi Gjeografike & Mekanizim</h3>
+                    <p>Zëvendësimi i punës krahut dhe zvogëlimi masiv i OPEX nëpërmjet pajisjeve modulare të
+                        specializuara malore (kualifikuar për <strong>nismat e IPARD</strong>).</p>
+                    <ul class="feature-list">
+                        <li><span class="icon">🚜</span> <strong>Agro-Mech (Articulated Loader):</strong> Thyhet në mes
+                            për hapësira zero. Me modulimin e tij super të shpejtë ("Quick-Attach") kthehet në mbajtës
+                            plehu, pirun të rëndë paletash ose kositëse brenda disa sekondave. Zëvendëson 3-4 mjete
+                            konvencionale de e vetë-shlyen koston në 2.5 vjet.</li>
+                        <li><span class="icon">🏗️</span> <strong>Platforma Crawler (5.5 Ton):</strong> Ky ekskavator
+                            zinxhir garanton pavarësinë gjeografike nga kontraktorët, përdoret thellësisht për të hapur
+                            themelet e Walipineve <em>Demetra</em>, instalimet hidraulike të <em>Earth-Tubes</em>, dhe
+                            menaxhimin e orteqeve të borës dhe rrugëve.</li>
+                    </ul>
+                </div>
+                <div class="visual-content">
+                    <div class="image-wrapper">
+                        <img src="assets/agro_mech.png" alt="Agro-Mech në veprim"
+                            onerror="this.src=''; this.parentElement.classList.add('fallback-bg');" class="slide-image">
+                        <div class="image-overlay"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 6: DEMETRA -->
+        <section class="slide" id="slide6" data-bg="assets/demetra_greenhouse.png">
+            <div class="content-split reverse">
+                <div class="visual-content">
+                    <div class="image-wrapper">
+                        <img src="assets/demetra_greenhouse.png" alt="Sistemi DEMETRA Walipini" class="slide-image">
+                        <div class="image-overlay"></div>
+                    </div>
+                </div>
+                <div class="text-content glass-panel">
+                    <div class="badge glow-cyan">Kompleksi Agro-Botanik</div>
+                    <h2 class="gradient-text">Sistemi "DEMETRA"</h2>
+                    <h3>Simbioza Ushqimore Industriale</h3>
+                    <p>Një kalim inxhinierik për të ushqyer masivisht 250 krerë dhe kultivim gjenetik, i ndarë në zona
+                        funksionale:</p>
+                    <ul class="feature-list timeline">
+                        <li><strong>Demetra Alpha ("Motorri i Proteinës"):</strong> Integruar brenda dhomës së Ambarit.
+                            Prodhon automatikisht <strong>1 Ton Fodder (aeroponikë 7-ditore)</strong>, duke anuluar
+                            plotësisht logjistikën sepse ushqimi dërgohet te kafshët në vetëm 10 minuta.</li>
+                        <li><strong>Demetra Beta (Walipini 1):</strong> Fabrika premium e "Cash Flow", prodhim
+                            microgreens në tregun HoReCa me anë të inercisë termike të thellësisë malore.</li>
+                        <li><strong>Demetra Gamma (Walipini 2):</strong> Depozitë Gjenetike dhe <strong>Akuaponikë e
+                                de-çiftuar</strong> ku vaska 10-Ton me troftë transferon vazhdimisht nitrates te mjetet
+                            hidroponike të Walipinit.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 7: Cheese Tunnel -->
+        <section class="slide" id="slide7" data-bg="assets/cheese_tunnel.png">
+            <div class="content-split">
+                <div class="text-content glass-panel">
+                    <div class="badge glow-gold">Katedralja Nëntokësore</div>
+                    <h2 class="gradient-text">Tuneli Gjeotermal</h2>
+                    <h3>Maturimi i Përsosur nën Tokë</h3>
+                    <p>Hapësirë e ndërtuar me thellësi në anë të kodrës malore, 12-14°C gjatë gjithë vitit
+                        ("Earth-Sheltered Vault").</p>
+                    <div class="card mb-4">
+                        <h4>Ftohja Pasive ("Earth-Tubes")</h4>
+                        <p>Inxhinieria inteligjente detyron që ajri i jashtëm të udhëtojë përmes 50 metrave nëntokë,
+                            duke kondicionuar natyralisht djathërat premium pa asnjë shpenzim artificial të energjisë
+                            ftohëse.</p>
+                    </div>
+                    <div class="card">
+                        <h4>Simbioza e Gazrave</h4>
+                        <p>Në vend që gazrat të humbasin, kulturat premium të kërpudhave brenda tunelit ushqehen me
+                            emetimet e <strong>CO2 nga djathi që vjetërohet</strong>. Mikro-klima balancon dhe prodhon
+                            natyralisht mungesën <strong>85-90% të lagështisë ajrore</strong> në mënyrë që lëkura e
+                            kaçkavallëve ekskluzivë të mos çahet kurrë.</p>
+                    </div>
+                </div>
+                <div class="visual-content">
+                    <div class="image-wrapper">
+                        <img src="assets/cheese_tunnel.png" alt="Tuneli i Djathit" class="slide-image">
+                        <div class="image-overlay"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 8: Modular Architecture -->
+        <section class="slide" id="slide8" data-bg="assets/modular_architecture.png">
+            <div class="content-split reverse">
+                <div class="visual-content">
+                    <div class="image-wrapper">
+                        <img src="assets/modular_architecture.png" alt="Arkitektura Modulare" class="slide-image">
+                        <div class="image-overlay"></div>
+                    </div>
+                </div>
+                <div class="text-content glass-panel">
+                    <div class="badge glow-blue">Masterplani</div>
+                    <h2 class="gradient-text">Arkitektura Teleskopike</h2>
+                    <h3>Zhvillimi Fazor & Zgjerimi Linear</h3>
+                    <p>Një strategji ndërtimi që minimizon rrezikun fillestar të kapitalit (CAPEX) dhe vetë-financon
+                        zgjerimin industrial pa ndërprerë operacionet.</p>
+                    <ul class="feature-list timeline">
+                        <li><strong>Faza 1 (Bërthama):</strong> 660 m². Përfshin Bllokun Frontal ("Zona e Bardhë" për
+                            banim/djathë) dhe Bllokun Zooteknik me ~65 kafshë. Parandalon rrezikun e "Katedrales Bosh"
+                            dhe ruan inercinë termike nga dita e parë.</li>
+                        <li><strong>Faza 2 (Zgjerimi Industrial):</strong> Shtimi i 25 metrave ekstra (Blloku Zooteknik
+                            II) në pjesën e pasme. Zgjeron kapacitetin në 250 krerë dhe një Fabrikë Fodder-i prej 1
+                            Ton/ditë. Ndërtimi ndodh ndërkohë që Faza 1 operon plotësisht.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 9: HESTIA Biogas -->
+        <section class="slide" id="slide9" data-bg="assets/hestia_biogas.png">
+            <div class="content-split">
+                <div class="text-content glass-panel">
+                    <div class="badge glow-orange">Zero-Waste</div>
+                    <h2 class="gradient-text">Sistemi "HESTIA"</h2>
+                    <h3>Bio-Reaktori Anaerobik</h3>
+                    <p>Laguna "Geo-Membrane Bladder" (zëvendësim total i betonit) transformon mbetjet industriale në
+                        energji të pastër pa lëshuar metan në atmosferë.</p>
+                    <ul class="feature-list">
+                        <li><span class="icon">♻️</span>
+                            <div class="feature-list-text"><strong>Injeksioni Bio-Kombinuar:</strong> Përzierje e ujit
+                                të lëngshëm të pasur me azot dhe rrënjëve agronomike nga stalla në thellësinë e
+                                gjeomembranës izoluese pa oksigjen.</div>
+                        </li>
+                        <li><span class="icon">🔥</span>
+                            <div class="feature-list-text"><strong>Ekstraktimi i Gazit:</strong> Gjeneron 60-80 m³
+                                Biogaz (CH4) ditor. Ndez kazanët termikë të pasterizimit dhe furnizon një gjenerator
+                                rryme për pavarësi në dimër.</div>
+                        </li>
+                        <li><span class="icon">🌱</span>
+                            <div class="feature-list-text"><strong>Vjelja e Kompostit:</strong> Pas fermentimit, lëngu
+                                (Bio-Slurry) shërben për kullotat, ndërsa fraksioni i ngurtë thehet në kompost premium
+                                (Digestate) për serat Walipini.</div>
+                        </li>
+                    </ul>
+                </div>
+                <div class="visual-content">
+                    <div class="image-wrapper">
+                        <img src="assets/hestia_biogas.png" alt="Sistemi Hestia Biogas" class="slide-image">
+                        <div class="image-overlay"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 10: Industrial Metabolism -->
+        <section class="slide" id="slide10" data-bg="assets/industrial_metabolism.png">
+            <div class="content-split reverse">
+                <div class="visual-content">
+                    <div class="image-wrapper">
+                        <img src="assets/industrial_metabolism.png" alt="Metabolizmi Industrial Uji dhe Energjia"
+                            class="slide-image">
+                        <div class="image-overlay"></div>
+                    </div>
+                </div>
+                <div class="text-content glass-panel">
+                    <div class="badge glow-cyan">Infrastruktura Kritike</div>
+                    <h2 class="gradient-text">Metabolizmi Industrial</h2>
+                    <h3>Simbioza e Ujit Dhe Energjisë </h3>
+                    <p>Rrjeti i decentralizuar "Off-Grid" për një fermë qe konsumon 4.85 Ton Ujë dhe 105 kWh energji në
+                        ditë, bazuar në parimin e mos-betonizimit (LNT).</p>
+                    <div class="grid-2-col">
+                        <div class="card mini-card">
+                            <h4>Bateritë Hidraulike ("Swarm Logic")</h4>
+                            <p>Rrjet prej 10 rezervuarësh HDPE (Total 50 Ton / Autonomi 10-ditore) pa themele betoni.
+                                Ndarë në ujë shiu për Akuaponikë, thellësi për pirje dhe presion të ngritur për larje.
+                            </p>
+                        </div>
+                        <div class="card mini-card">
+                            <h4>Implanti Diellor 3-Fazor</h4>
+                            <p>Fushë 40 kWp me Inverter Hibrid 30kW. Mbështetet nga banka madhore e baterive 100 kWh
+                                (LiFePO4) për ngarkesa 24/7. Sigurohet nga një Gjenerator 20kW për dimër.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Navigation Controls -->
+        <div class="controls">
+            <button id="prevBtn" onclick="prevSlide()" class="control-btn" aria-label="Kthehu Para">←</button>
+            <div class="slide-counter"><span id="currentSlideNum">1</span> / <span id="totalSlidesCount">10</span></div>
+            <button id="nextBtn" onclick="nextSlide()" class="control-btn" aria-label="Shko Pas">→</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
